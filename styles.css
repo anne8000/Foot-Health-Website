@@ -250,7 +250,7 @@ img{max-width:100%;display:block;}a{text-decoration:none;color:inherit;}
 .card p{font-size:1rem;color:#555;}
 
 /* Testimonials */
-section.testimonials{padding:4rem 1rem;background:#fff;}
+section.testimonials{padding:2rem 1rem;background:#fff;}
 section.testimonials h2{font-size:2rem;color:var(--dark-text);text-align:center;margin-bottom:1.5rem;}
 section.testimonials blockquote{border-left:4px solid var(--primary);padding-left:1rem;margin:1rem auto;max-width:800px;color:#444;}
 section.testimonials cite{display:block;text-align:right;margin-top:.5rem;color:#555;}
@@ -430,7 +430,7 @@ footer{background:#efefef;color:#333;text-align:center;padding:1rem;font-size:.9
 /* --- Prices Section --- */
 .prices {
     background: #fff;
-    padding: 5rem 1rem;
+    padding: 2rem 1rem;
     text-align: center;
 }
 
